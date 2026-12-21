@@ -1,0 +1,6 @@
+{
+  "name": "Omni AGI",
+  "description": "Your all-in-one autonomous AI workspace unifying Stock Signal market intelligence, multi-agent workflows, automation, Business Radar discovery, and YouTube operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
