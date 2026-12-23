@@ -22,18 +22,25 @@ import {
   PrivacyPolicyPage,
   TermsOfServicePage,
 } from './components/LegalPages';
+import { DeleteAccountPage } from './components/DeleteAccountPage';
 import type { ModalType, PageRoute } from './data/platformData';
 
 function routeFromLocation(): PageRoute {
   const hash = window.location.hash.replace(/^#\/?/, '').toLowerCase();
   if (hash === 'privacy' || hash === 'privacy-policy') return 'privacy';
   if (hash === 'terms' || hash === 'terms-of-service') return 'terms';
+  if (hash === 'delete-account' || hash === 'account-deletion' || hash === 'deleteaccount') {
+    return 'delete-account';
+  }
   if (hash === 'about') return 'about';
   if (hash === 'faq') return 'faq';
 
   const pathname = window.location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
   if (pathname === 'privacy' || pathname === 'privacy-policy') return 'privacy';
   if (pathname === 'terms' || pathname === 'terms-of-service') return 'terms';
+  if (pathname === 'delete-account' || pathname === 'account-deletion' || pathname === 'deleteaccount') {
+    return 'delete-account';
+  }
   if (pathname === 'about') return 'about';
   if (pathname === 'faq') return 'faq';
 
@@ -46,6 +53,7 @@ const ROUTE_PATHS: Record<PageRoute, string> = {
   faq: '#/faq',
   privacy: '#/privacy',
   terms: '#/terms',
+  'delete-account': '#/delete-account',
 };
 
 export default function App() {
@@ -113,6 +121,14 @@ export default function App() {
 
         {page === 'terms' && (
           <TermsOfServicePage onBack={() => navigateTo('home')} onOpenModal={setActiveModal} />
+        )}
+
+        {page === 'delete-account' && (
+          <DeleteAccountPage
+            onBack={() => navigateTo('home')}
+            onNavigate={navigateTo}
+            onOpenModal={setActiveModal}
+          />
         )}
       </main>
 

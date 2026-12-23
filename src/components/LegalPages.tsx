@@ -81,7 +81,7 @@ const PRIVACY_SECTIONS: PolicySection[] = [
     bullets: [
       'Active Workspace Retention: Your account profile, generated briefs, and integration settings remain stored while your account is active.',
       'Telemetry & Log Expiry: Diagnostic and execution logs are retained for limited operational periods before automated rotation and deletion.',
-      'Deletion Requests: You may request permanent deletion of your account or specific workspace items at any time by emailing Omni.agi0@gmail.com. Upon verification, active records are queued for removal except where retention is required by law.',
+      'Deletion Requests: You may request permanent deletion of your account or specific workspace items at any time by emailing kajaj8837@gmail.com. Upon verification, active records are queued for removal except where retention is required by law.',
     ],
   },
   {
@@ -112,7 +112,7 @@ const PRIVACY_SECTIONS: PolicySection[] = [
     title: 'Contact',
     intro: 'For privacy inquiries, data export requests, OAuth questions, or account deletion requests, contact Omni AGI directly:',
     bullets: [
-      'Official Privacy Email: Omni.agi0@gmail.com',
+      'Official Privacy Email: kajaj8837@gmail.com',
       'Verification Note: Please send requests from your registered email address and specify the action you are requesting so our team can assist efficiently.',
     ],
   },
@@ -135,7 +135,7 @@ const TERMS_SECTIONS: PolicySection[] = [
     bullets: [
       'Eligibility & Accuracy: You must provide accurate contact information when requesting access or registering an account and keep those details up to date.',
       'Credential Security: You are responsible for safeguarding your login credentials, API configurations, and connected OAuth authorizations.',
-      'Account Activity: Any task, automation, upload, or API request initiated through your authenticated session is your responsibility. Notify Omni.agi0@gmail.com promptly if you suspect unauthorized access.',
+      'Account Activity: Any task, automation, upload, or API request initiated through your authenticated session is your responsibility. Notify kajaj8837@gmail.com promptly if you suspect unauthorized access.',
     ],
   },
   {
@@ -238,7 +238,7 @@ const TERMS_SECTIONS: PolicySection[] = [
     number: '13',
     title: 'Contact',
     bullets: [
-      'Official Legal & Support Email: Omni.agi0@gmail.com',
+      'Official Legal & Support Email: kajaj8837@gmail.com',
       'For questions regarding these Terms of Service, acceptable use, billing policies, or account requests, please write to us using the email above.',
     ],
   },
@@ -314,11 +314,11 @@ export function PrivacyPolicyPage({ onBack, onOpenModal }: LegalPageProps) {
         <div>
           <p className="font-display text-base font-semibold text-white">Privacy Team Contact</p>
           <a
-            href="mailto:Omni.agi0@gmail.com"
+            href="mailto:kajaj8837@gmail.com"
             className="mt-1 inline-flex items-center gap-2 text-sm text-[#D4D4D8] hover:text-white"
           >
             <Mail className="h-4 w-4" />
-            <span>Omni.agi0@gmail.com</span>
+            <span>kajaj8837@gmail.com</span>
           </a>
         </div>
         {onOpenModal && (
@@ -400,11 +400,11 @@ export function TermsOfServicePage({ onBack, onOpenModal }: LegalPageProps) {
         <div>
           <p className="font-display text-base font-semibold text-white">Legal & Support Contact</p>
           <a
-            href="mailto:Omni.agi0@gmail.com"
+            href="mailto:kajaj8837@gmail.com"
             className="mt-1 inline-flex items-center gap-2 text-sm text-[#D4D4D8] hover:text-white"
           >
             <Mail className="h-4 w-4" />
-            <span>Omni.agi0@gmail.com</span>
+            <span>kajaj8837@gmail.com</span>
           </a>
         </div>
         {onOpenModal && (
@@ -547,7 +547,7 @@ export function FaqPage({ onBack, onOpenModal }: LegalPageProps) {
         <div className="mono-card mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl p-6 sm:flex-row sm:items-center">
           <div>
             <p className="font-display text-base font-semibold text-white">Still have questions?</p>
-            <p className="mt-1 text-sm text-[#A1A1AA]">Email us at Omni.agi0@gmail.com or send a note.</p>
+            <p className="mt-1 text-sm text-[#A1A1AA]">Email us at kajaj8837@gmail.com or send a note.</p>
           </div>
           <button
             type="button"

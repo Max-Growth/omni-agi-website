@@ -201,6 +201,15 @@ export function FinalCtaFooter({
                       Terms of Service
                     </button>
                   </li>
+                  <li>
+                    <button
+                      type="button"
+                      onClick={() => onNavigate('delete-account')}
+                      className="transition-colors hover:text-white cursor-pointer"
+                    >
+                      Delete Account
+                    </button>
+                  </li>
                 </ul>
               </div>
 
@@ -227,11 +236,11 @@ export function FinalCtaFooter({
                   </li>
                   <li>
                     <a
-                      href="mailto:Omni.agi0@gmail.com"
+                      href="mailto:kajaj8837@gmail.com"
                       className="inline-flex items-center gap-1.5 text-xs text-white underline-offset-4 hover:underline break-all"
                     >
                       <Mail className="h-3.5 w-3.5 shrink-0" />
-                      <span>Omni.agi0@gmail.com</span>
+                      <span>kajaj8837@gmail.com</span>
                     </a>
                   </li>
                 </ul>

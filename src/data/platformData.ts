@@ -1,4 +1,4 @@
-export type PageRoute = 'home' | 'about' | 'faq' | 'privacy' | 'terms';
+export type PageRoute = 'home' | 'about' | 'faq' | 'privacy' | 'terms' | 'delete-account';
 
 export type ModalType = 'contact' | 'get-app' | 'demo' | null;
 
